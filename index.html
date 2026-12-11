@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Update Plinko v1.1</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: #080d18;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 390px;
+    background: #111a2b;
+    border: 1px solid #26354c;
+    border-radius: 22px;
+    padding: 30px 24px;
+    text-align: center;
+    box-shadow: 0 15px 50px #0008;
+}
+
+.icon {
+    width: 85px;
+    height: 85px;
+    background: #26334b;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    margin: 0 auto 22px;
+}
+
+.version {
+    display: inline-block;
+    padding: 7px 14px;
+    border-radius: 20px;
+    background: #173c35;
+    color: #40e6a0;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+h2 {
+    font-size: 23px;
+    margin-bottom: 13px;
+}
+
+.description {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #aab6c9;
+    margin-bottom: 23px;
+}
+
+.notice {
+    background: #1b263a;
+    border: 1px solid #34445e;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 13px;
+    line-height: 1.7;
+    color: #d5deec;
+    margin-bottom: 23px;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background: #20c968;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+.footer {
+    margin-top: 23px;
+    font-size: 11px;
+    color: #697991;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="icon">🔒</div>
+
+    <div class="version">UPDATE TERSEDIA • V1.1</div>
+
+    <h2>Akses Login Ditutup</h2>
+
+    <p class="description">
+        Aplikasi Plinko telah diperbarui ke versi terbaru v1.1.
+        Untuk sementara, akses login versi lama tidak dapat digunakan.
+    </p>
+
+    <div class="notice">
+        <strong>⚠️ Informasi Pembaruan</strong><br>
+        Silakan hubungi admin untuk mendapatkan informasi
+        mengenai pembaruan dan akses aplikasi versi terbaru.
+    </div>
+
+    <button onclick="hubungiAdmin()">
+        🟢 Hubungi Admin via WhatsApp
+    </button>
+
+    <div class="footer">
+        PLINKO APP • SYSTEM UPDATE V1.1
+    </div>
+
+</div>
+
+<script>
+function hubungiAdmin() {
+    const nomor = "6287870344506";
+    const pesan = encodeURIComponent(
+        "Halo Admin, saya ingin meminta bantuan akses login Plinko setelah update ke versi 1.1."
+    );
+
+    window.location.href =
+        "https://wa.me/" + nomor + "?text=" + pesan;
+}
+</script>
+
+</body>
+</html>
